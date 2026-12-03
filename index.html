@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211a3a">
+  <title>AHMED WORLD | عالمك الدراسي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" id="petals"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home"><span class="brand-mark">✦</span><span>AHMED <b>WORLD</b><small>YOUR STUDY ADVENTURE</small></span></a>
+      <div class="profile-mini"><div class="mini-avatar">あ</div><div><strong>بطل العالم</strong><small>رحلتك بدأت للتو</small></div><span class="online-dot"></span></div>
+      <nav class="nav-menu">
+        <a class="nav-link active" href="#home" data-page="home"><i>⌂</i> الرئيسية</a>
+        <a class="nav-link" href="#quests" data-page="quests"><i>⚔</i> المهام والتحديات</a>
+        <a class="nav-link" href="#focus" data-page="focus"><i>◷</i> منطقة التركيز</a>
+        <a class="nav-link" href="#review" data-page="review"><i>✧</i> المراجعة الذكية</a>
+        <a class="nav-link" href="#schedule" data-page="schedule"><i>▦</i> جدول حياتي</a>
+        <a class="nav-link" href="#prayer" data-page="prayer"><i>☾</i> الصلاة</a>
+        <a class="nav-link" href="#worship" data-page="worship"><i>۞</i> الورد والأذكار</a>
+        <a class="nav-link" href="#rewards" data-page="rewards"><i>♛</i> متجر الجوائز</a>
+        <a class="nav-link" href="#music" data-page="music"><i>♫</i> مشغل الصوت</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="streak-card"><span>🔥</span><div><b id="streak">0 يوم</b><small>سلسلة الالتزام</small></div></div>
+        <button class="soft-button" id="resetDay">↻ إعادة ضبط مهام اليوم</button>
+        <small class="side-note">خطوة صغيرة كل يوم تصنع فرقاً كبيراً.</small>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><div class="eyebrow">✦ YOUR PERSONAL ANIME UNIVERSE</div><h1 id="pageTitle">أهلاً بعودتك، أيها البطل <span>♡</span></h1></div>
+        <div class="top-actions"><div class="level-pill">✧ المستوى <b id="levelTop">1</b></div><button class="icon-button" id="soundToggle" title="تشغيل/إيقاف المؤثرات">♫</button><div class="date-chip" id="todayDate"></div></div>
+      </header>
+
+      <section class="page active" id="page-home">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <div class="hero-tag"><span class="live-dot"></span> مغامرتك مستمرة</div>
+            <h2>كل إنجاز صغير<br><em>يقربك من حلمك.</em></h2>
+            <p>مش مطلوب تكون مثالياً؛ المطلوب تبدأ، وتكمل خطوة وراء خطوة.</p>
+            <button class="primary-button" data-go="focus">ابدأ جلسة تركيز <span>←</span></button>
+            <div class="hero-stats"><div><b id="heroXP">0</b><small>نقطة خبرة</small></div><div><b id="doneCount">0</b><small>مهمة مكتملة</small></div><div><b id="progressPercent">0%</b><small>إنجاز اليوم</small></div></div>
+          </div>
+          <div class="anime-stage">
+            <div class="moon"></div><div class="torii">⛩</div>
+            <div class="anime-boy"><div class="hair"></div><div class="face"><i></i><i></i><b></b></div><div class="neck"></div><div class="body"></div><div class="scarf"></div></div>
+            <div class="anime-girl"><div class="hair"></div><div class="face"><i></i><i></i><b></b></div><div class="neck"></div><div class="body"></div><div class="ribbon"></div></div>
+            <div class="stage-caption">✿ رفيقا رحلتك ✿</div><div class="floating-star star-a">✦</div><div class="floating-star star-b">✧</div><div class="floating-star star-c">✦</div>
+          </div>
+        </div>
+
+        <div class="section-heading"><div><span class="eyebrow">YOUR JOURNEY</span><h2>لوحة تقدمك</h2></div><span class="subtle">كل نقطة تقربك من المستوى التالي</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-icon pink">✧</div><small>نقاط الخبرة XP</small><strong id="xpValue">0</strong><div class="xp-track"><span id="xpBar"></span></div></article>
+          <article class="stat-card"><div class="stat-icon violet">♛</div><small>مستواك الحالي</small><strong id="levelValue">1</strong><span class="stat-foot" id="nextLevel">ابدأ رحلتك!</span></article>
+          <article class="stat-card"><div class="stat-icon blue">✓</div><small>مهام اليوم</small><strong id="taskValue">0/0</strong><span class="stat-foot">كل مهمة لها قيمة</span></article>
+          <article class="stat-card"><div class="stat-icon gold">☾</div><small>صلوات تم تسجيلها</small><strong id="prayerValue">0/5</strong><span class="stat-foot">حافظ على وقتك</span></article>
+        </div>
+        <div class="dashboard-grid">
+          <article class="panel"><div class="panel-heading"><div><span class="eyebrow">TODAY QUESTS</span><h3>مهمات اليوم</h3></div><button class="text-button" data-go="quests">كل المهام ←</button></div><div id="homeTasks" class="task-list"></div></article>
+          <article class="panel companion-panel"><div class="panel-heading"><div><span class="eyebrow">COMPANION MESSAGE</span><h3>رسالة رفيقتك</h3></div><span class="tiny-heart">♡</span></div><div class="companion-message"><div class="companion-face">✿</div><div><b id="companionTitle">أنا مؤمنة بقدرتك!</b><p id="companionText">ابدأ بمهمة واحدة فقط. البداية هي أصعب خطوة.</p></div></div><div class="quote-line">“الاستمرار أقوى من الحماس المؤقت.”</div></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-quests">
+        <div class="page-intro"><span class="eyebrow">QUEST BOARD</span><h2>لوحة المهام والتحديات</h2><p>اختار مهام واقعية، وأنجزها على مهلك. كل مهمة مكتملة تمنحك نقاط خبرة.</p></div>
+        <div class="panel quest-board"><div class="add-task-row"><input id="taskInput" type="text" placeholder="اكتب مهمة واضحة وقابلة للإنجاز..."><select id="taskCategory"><option>مذاكرة</option><option>صلاة</option><option>راحة</option><option>حياة</option></select><button class="primary-button" id="addTask">＋ إضافة مهمة</button></div><div class="quest-toolbar"><div><span class="eyebrow">DAILY QUESTS</span><h3>مهام اليوم</h3><small id="questCount">0 مهام</small></div><select id="taskFilter" aria-label="فلترة المهام"><option value="الكل">كل المهام</option><option>مذاكرة</option><option>صلاة</option><option>راحة</option><option>حياة</option><option value="مكتملة">مكتملة</option><option value="غير مكتملة">غير مكتملة</option></select></div><div class="quest-progress"><span id="questProgressText">0% من مهامك</span><div><i id="questProgressBar"></i></div></div><div id="allTasks" class="task-list"></div></div>
+        <div class="challenge-banner"><span>🏆</span><div><b>تحدي الأسبوع</b><p>أنجز 5 جلسات تركيز خلال الأسبوع وافتح مكافأة جديدة لشخصيتك.</p></div><div class="challenge-count" id="weeklySessions">0/5</div></div>
+      </section>
+
+      <section class="page" id="page-focus">
+        <div class="page-intro"><span class="eyebrow">FOCUS SANCTUARY</span><h2>منطقة التركيز</h2><p>جلسة واحدة هادئة أفضل من ساعات مشتتة.</p></div>
+        <div class="focus-layout">
+          <article class="panel timer-panel">
+            <div class="timer-mode"><button class="mode-button selected" data-minutes="25">تركيز 25</button><button class="mode-button" data-minutes="50">تركيز 50</button><button class="mode-button" data-minutes="5">استراحة 5</button></div>
+            <div class="timer-ring" id="timerRing"><div class="timer-inner"><span id="timerLabel">وقت التركيز</span><strong id="timerDisplay">25:00</strong><small id="timerHint">أنت قادر على إنجازها</small></div></div>
+            <div class="timer-controls"><button class="primary-button" id="timerStart">ابدأ</button><button class="secondary-button" id="timerReset">إعادة</button></div>
+            <div class="timer-subject"><label for="focusSubject">هتذاكر إيه؟</label><input id="focusSubject" placeholder="مثلاً: الرياضيات - الدرس الأول"></div>
+          </article>
+          <article class="panel focus-side"><span class="eyebrow">FOCUS RULES</span><h3>قواعد جلسة ناجحة</h3><div class="rule"><span>01</span><div><b>حدد هدفاً واحداً</b><small>مهمة واضحة قبل بدء المؤقت.</small></div></div><div class="rule"><span>02</span><div><b>ابعد المشتتات</b><small>اقفل الإشعارات غير الضرورية.</small></div></div><div class="rule"><span>03</span><div><b>استرح بعد الجلسة</b><small>الراحة جزء من الخطة.</small></div></div><div class="focus-reward">✧ إكمال جلسة تركيز يمنحك <b>+15 XP</b></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-review">
+        <div class="page-intro"><span class="eyebrow">SMART MEMORY</span><h2>المراجعة المتباعدة</h2><p>سجل دروسك، وسنرتب لك مراجعات بعد يوم، و3 أيام، وأسبوع، وأسبوعين.</p></div>
+        <div class="panel"><div class="add-task-row"><input id="lessonInput" placeholder="اسم الدرس الذي ذاكرته..."><select id="lessonSubject"><option>رياضيات</option><option>فلسفة</option><option>فرنسي</option><option>إنجليزي</option><option>تاريخ</option><option>علوم متكاملة</option><option>برمجة</option></select><button class="primary-button" id="addLesson">＋ تسجيل درس</button></div><div class="panel-heading"><h3>قائمة المراجعة</h3><span class="subtle">المواعيد القادمة</span></div><div id="reviewList" class="review-list"></div></div>
+      </section>
+
+      <section class="page" id="page-schedule">
+        <div class="page-intro"><span class="eyebrow">LIFE BALANCE</span><h2>جدول حياتي</h2><p>جدول مبدئي حسب توزيع المواد الأسبوعي. عدّل الأوقات لتناسب مواعيدك الحقيقية.</p></div>
+        <div class="schedule-toolbar panel"><div><span class="eyebrow">WEEKLY PLANNER</span><h3>خطة الأسبوع مقسمة على اليوم</h3><p class="subtle">اضغط «تعديل اليوم» لتغيير المهام والمواعيد بنفسك. كل تعديل يتحفظ على جهازك.</p></div><span class="schedule-mark">▦</span></div><div class="schedule-note">✦ المواعيد افتراضية كبداية. عدّلها لتناسب المدرسة والدروس والراحة والصلاة. لا يلزم الالتزام الحرفي بالخطة.</div><div id="scheduleList" class="schedule-list"></div>
+      </section>
+
+      <section class="page" id="page-prayer">
+        <div class="page-intro"><span class="eyebrow">DAILY BALANCE</span><h2>متابعة الصلاة</h2><p>سجّل الصلوات التي أديتها، وخلي المتابعة تذكيراً لطيفاً بالاستمرار.</p></div>
+        <div class="panel prayer-panel"><div class="prayer-top"><div><h3>صلوات اليوم</h3><p id="prayerDate"></p></div><div class="prayer-progress"><strong id="prayerProgress">0%</strong><small>من الصلوات المسجلة</small></div></div><div id="prayerList" class="prayer-list"></div><div class="prayer-time-settings"><label>المدينة<input id="prayerCity" value="Cairo" placeholder="مثلاً: Cairo"></label><label>الدولة<input id="prayerCountry" value="Egypt" placeholder="مثلاً: Egypt"></label><button class="primary-button" id="loadPrayerTimes">جلب مواقيت الصلاة</button></div><div class="prayer-times-grid" id="prayerTimesGrid"><div class="empty-state">اضغط جلب المواقيت لعرض مواعيد الصلاة للمدينة التي تختارها.</div></div><p class="subtle tiny">يمكنك تسجيل الصلاة يدوياً. المواقيت تعتمد على خدمة حسابية وقد تختلف حسب الجهة المحلية.</p></div>
+      </section>
+
+      <section class="page" id="page-worship">
+        <div class="page-intro"><span class="eyebrow">DAILY QURAN & AZKAR</span><h2>وردك اليومي والأذكار</h2><p>أنت تحدد المقدار المناسب لك. اقرأ بهدوء، وعند إتمام ورد اليوم سيُقفل الإنجاز حتى يتجدد اليوم التالي.</p></div>
+        <div class="worship-grid">
+          <article class="panel daily-card"><div class="panel-heading"><div><span class="eyebrow">QURAN JOURNEY</span><h3>ورد القرآن اليومي</h3></div><span class="worship-symbol">۞</span></div>
+            <div class="worship-settings"><label>السورة التي تريد القراءة منها<select id="dailySurah"></select></label><label>عدد الآيات يومياً<select id="dailyAyahCount"><option value="5">5 آيات</option><option value="10" selected>10 آيات</option><option value="15">15 آية</option><option value="20">20 آية</option><option value="30">30 آية</option></select></label><button class="primary-button" id="loadDailyQuran">ابدأ ورد اليوم</button></div>
+            <div id="dailyQuranText" class="quran-reading"><div class="empty-state">اختار السورة والعدد واضغط «ابدأ ورد اليوم» لعرض الآيات هنا.</div></div><div class="daily-completion"><span id="quranProgressLabel">لم يبدأ ورد اليوم</span><button class="primary-button" id="finishQuranWird" disabled>أتممت ورد القرآن ✓</button></div>
+          </article>
+          <article class="panel daily-card"><div class="panel-heading"><div><span class="eyebrow">REMEMBRANCE</span><h3>ورد الأذكار</h3></div><span class="worship-symbol">✿</span></div>
+            <div class="worship-settings"><label>اختر الورد<select id="azkarType"><option value="morning">أذكار الصباح</option><option value="evening">أذكار المساء</option><option value="afterPrayer">أذكار بعد الصلاة</option></select></label><label>العدد الذي تريده يومياً<select id="azkarTarget"><option value="3">3 مرات</option><option value="10" selected>10 مرات</option><option value="33">33 مرة</option><option value="100">100 مرة</option></select></label><button class="primary-button" id="startAzkar">ابدأ الذكر</button></div>
+            <div class="azkar-box"><b id="azkarText">سبحان الله وبحمده</b><small id="azkarNote">ذكر مختار — يمكنك ضبط العدد الذي يناسبك.</small><div class="azkar-counter"><strong id="azkarCount">0</strong><span id="azkarTargetLabel">/ 10</span></div><button class="azkar-tap" id="azkarTap" disabled>اضغط بعد الذكر ✿</button></div><div class="daily-completion"><span id="azkarProgressLabel">لم يبدأ ورد الأذكار</span><button class="secondary-button" id="resetAzkarToday">إعادة الورد (قبل الإكمال)</button></div>
+          </article>
+        </div>
+        <section class="panel azkar-library" id="azkarLibrary">
+          <div class="panel-heading"><div><span class="eyebrow">YOUR DAILY REMEMBRANCE</span><h3>مكتبة الأذكار المهمة</h3><p class="subtle">اختار القسم، اقرأ الذكر، وافهم معناه. العدّ هنا مساعد للتنظيم وليس شرطًا لصحة الذكر.</p></div><span class="worship-symbol">☾</span></div>
+          <div class="azkar-category-tabs" role="tablist" aria-label="تصنيفات الأذكار">
+            <button class="azkar-category active" data-azkar-category="morning">☀️ الصباح</button><button class="azkar-category" data-azkar-category="evening">🌙 المساء</button><button class="azkar-category" data-azkar-category="afterPrayer">🕌 بعد الصلاة</button><button class="azkar-category" data-azkar-category="beforeStudy">📚 قبل المذاكرة</button><button class="azkar-category" data-azkar-category="general">✨ أذكار عامة</button><button class="azkar-category" data-azkar-category="sleep">🌜 النوم</button>
+          </div>
+          <div class="azkar-category-intro" id="azkarCategoryIntro">أذكار الصباح: تُقال في الصباح، وخذ منها ما تيسر دون ضغط.</div>
+          <div class="azkar-library-list" id="azkarLibraryList"><div class="empty-state">جاري تجهيز الأذكار…</div></div>
+          <div class="azkar-study-note"><b>📖 ملحوظة مهمة قبل المذاكرة:</b> لا يوجد دعاء مخصوص ثابت باسم «دعاء قبل المذاكرة». تقدر تقول الأدعية القرآنية مثل «رَبِّ زِدْنِي عِلْمًا» وتدعو ربنا بكلامك، ثم تبدأ بالأخذ بالأسباب: الفهم والمراجعة.</div>
+        </section>
+        <div class="panel worship-note"><b>تنبيه لطيف:</b> اجعل الورد عبادة وطمأنينة، وليس سباقاً. يمكنك اختيار عدد صغير أو أخذ استراحة، ولا توجد عقوبة عند عدم الإكمال.</div>
+      </section>
+      <section class="page" id="page-rewards"><div class="page-intro"><span class="eyebrow">REWARD GARDEN</span><h2>متجر الجوائز</h2><p>استبدل نقاط الخبرة بمكافآت لطيفة تختارها، مع ترك مساحة للراحة والترفيه المتوازن.</p></div>
+        <div class="reward-balance panel"><div><span class="eyebrow">YOUR XP WALLET</span><h3>رصيدك الحالي: <strong id="rewardBalance">0 XP</strong></h3></div><div class="reward-badge">♛</div></div>
+        <div class="reward-store-grid" id="rewardStore"></div>
+        <div class="panel add-reward-panel"><div class="panel-heading"><div><span class="eyebrow">CUSTOM REWARD</span><h3>أضف مكافأتك الخاصة</h3></div></div><div class="add-task-row"><input id="rewardNameInput" placeholder="مثلاً: 30 دقيقة لعبة أو رسم"><input id="rewardCostInput" type="number" min="10" step="10" placeholder="تكلفة XP"><button class="primary-button" id="addReward">＋ إضافة مكافأة</button></div><div id="customRewards" class="custom-rewards-list"></div></div>
+      </section>
+      <section class="page" id="page-music">
+        <div class="page-intro"><span class="eyebrow">SOUND GARDEN</span><h2>حديقة الصوت</h2><p>ابحث عن أغانيك وشغّلها كاملة، أو شغّل ملفاتك، أو استمع للقرآن الكريم آيةً بعد آية.</p></div>
+        <div class="music-tabs"><button class="music-tab active" data-mode="music">♫ الأغاني</button><button class="music-tab" data-mode="quran">۞ القرآن الكريم</button></div>
+        <div class="music-layout">
+          <article class="panel search-panel">
+            <div id="musicSearchArea">
+              <div class="search-row"><input id="musicQuery" placeholder="ابحث باسم الأغنية أو الفنان..."><button class="primary-button" id="musicSearch">بحث</button></div>
+              <div class="search-mode-note" id="searchModeNote"></div>
+              <details class="yt-settings" id="ytSettings">
+                <summary>⚙ تشغيل نتائج البحث كاملة (مفتاح YouTube)</summary>
+                <div class="yt-settings-body">
+                  <ol>
+                    <li>ادخل <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">Google Cloud Console</a> بحساب جوجل.</li>
+                    <li>اعمل مشروع جديد، ومن «APIs &amp; Services» فعّل <b>YouTube Data API v3</b>.</li>
+                    <li>من «Credentials» اختار «Create credentials ← API key» وانسخ المفتاح.</li>
+                    <li>الصقه هنا واضغط حفظ. مجاني، ويكفي حوالي 100 بحث في اليوم.</li>
+                  </ol>
+                  <div class="full-track-row"><input id="ytKeyInput" type="password" placeholder="الصق مفتاح YouTube API هنا" autocomplete="off"><button class="primary-button" id="saveYTKey">حفظ</button><button class="secondary-button" id="clearYTKey">مسح</button></div>
+                  <p class="subtle tiny">المفتاح بيتحفظ على جهازك بس، ومش بيتبعت لأي مكان غير YouTube.</p>
+                </div>
+              </details>
+              <div class="extra-sources">
+                <div class="full-track-row"><input id="fullTrackUrl" placeholder="أو الصق رابط أغنية من YouTube"><button class="secondary-button" id="loadFullTrack">▶ تشغيل</button></div>
+                <label class="file-pick" for="localMP3Input">♫ شغّل ملفات MP3 من جهازك<input id="localMP3Input" type="file" accept="audio/*,.mp3" multiple hidden></label>
+              </div>
+            </div>
+            <div id="quranSearchArea" class="hidden"><div class="quran-selects"><label>السورة<select id="surahSelect"></select></label><label>القارئ<select id="reciterSelect"><option value="ar.alafasy">مشاري العفاسي</option><option value="ar.abdulbasitmurattal">عبدالباسط عبدالصمد</option><option value="ar.husary">محمود خليل الحصري</option><option value="ar.minshawi">محمد صديق المنشاوي</option><option value="ar.abdurrahmaansudais">عبدالرحمن السديس</option><option value="ar.mahermuaiqly">ماهر المعيقلي</option></select></label></div><button class="primary-button full-button" id="playQuran">استمع للسورة</button><p class="subtle tiny">الصوت من خدمة AlQuran Cloud العامة؛ يلزم اتصال بالإنترنت.</p></div>
+            <div class="panel-heading result-heading"><h3 id="resultTitle">نتائج البحث</h3><span class="subtle" id="resultCount"></span></div><div id="musicResults" class="music-results"><div class="empty-state">اكتب اسم أغنية للبحث عنها 🎧</div></div>
+          </article>
+          <article class="panel player-panel" id="playerPanel">
+            <div class="np-visual">
+              <div class="vinyl-stage" id="vinylStage"><div class="vinyl"></div><div class="vinyl-label" id="albumArt"><span>♫</span></div><div class="tonearm"></div></div>
+              <div class="yt-wrap hidden" id="ytWrap"><div id="ytPlayer"></div></div>
+            </div>
+            <div class="now-playing"><span class="np-badge" id="npBadge">جاهز</span><h3 id="nowTitle">اختر شيئاً تستمع إليه</h3><p id="nowArtist">الموسيقى تصنع أجواء التركيز</p></div>
+            <div class="np-progress"><span id="npCur">0:00</span><input type="range" id="npSeek" min="0" max="1000" value="0" aria-label="موضع التشغيل"><span id="npDur">0:00</span></div>
+            <div class="np-controls"><button id="npPrev" class="np-btn" title="السابق">⏮</button><button id="npPlay" class="np-play" title="تشغيل/إيقاف">▶</button><button id="npNext" class="np-btn" title="التالي">⏭</button></div>
+            <div class="np-volume"><span>🔈</span><input type="range" id="npVol" min="0" max="100" value="80" aria-label="مستوى الصوت"><span>🔊</span></div>
+            <audio id="audioPlayer" preload="metadata"></audio>
+            <div class="player-foot"><span id="localPlaylistLabel">القائمة فاضية</span><span id="audioStatus">جاهز للتشغيل</span></div>
+          </article>
+        </div>
+      </section>
+      <footer class="footer">صُمم بحب لرحلتك الدراسية <span>✿</span> AHMED WORLD</footer>
+    </main>
+  </div>
+  <aside class="global-audio-dock" id="globalAudioDock" aria-label="مشغل الصوت السريع">
+    <div class="dock-cover" id="dockCover">♫</div>
+    <div class="dock-track"><b id="dockTitle">AHMED WORLD MUSIC</b><small id="dockArtist">اختار أغنية أو تلاوة من حديقة الصوت</small><div class="dock-progress"><i id="dockProgress"></i></div></div>
+    <button class="dock-btn" id="dockPlay" title="تشغيل أو إيقاف">▶</button>
+    <button class="dock-mini" id="dockNext" title="التالي">⏭</button>
+    <button class="dock-mini" id="dockOpenMusic" title="فتح المشغّل">♫</button>
+  </aside>
+  <div class="toast" id="toast"></div>
+  <div class="level-up hidden" id="levelUp"><div class="level-burst">✦</div><div class="level-box"><span>✧ NEW LEVEL ✧</span><h2>مستوى جديد!</h2><p id="levelUpText">أحسنت، أنت تتطور!</p><button class="primary-button" id="closeLevelUp">متابعة الرحلة</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
